@@ -219,7 +219,7 @@ The architecture map illustrates the distinction between resources deployed thro
 - Green — Managed through the CloudFormation stack.
 - Orange — Manually created resources outside the stack.
 
-![NovaPay AWS Account Map](account-map.png)
+![NovaPay AWS Account Map](account-map.png) 
 
 The map provides a visual representation of infrastructure ownership, deployment management, and the configuration drift identified during the audit.
 
