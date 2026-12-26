@@ -187,8 +187,11 @@ Based on the evidence, security exposure, operational impact, and financial impl
 | Priority | Finding | Recommended Action |
 
 |---|---|---|
+
 | 1 | Public S3 receipts bucket | Restrict public access and secure customer receipt data. |
+
 | 2 | Infrastructure outside IaC | Bring unmanaged infrastructure under controlled Infrastructure as Code. |
+
 | 3 | Unused 30 GB EBS volume | Verify dependencies and retention requirements, then remove the unused resource. |
 
 **Engineering decision:** 
