@@ -106,10 +106,15 @@ The audit identified approximately **30 AWS resources deployed through the Cloud
 
 The four manually provisioned resources were:
 | Resource | Configuration | Management Status |
+
 |---|---|---|
+
 | Legacy payouts server | EC2 instance | Manually created |
+
 | Security group | Associated with legacy EC2 server | Manually created |
+
 | Root EBS volume | 8 GB | Manually created |
+
 | Additional EBS volume | 30 GB | Manually created |
 
 **Finding:** These resources were not represented in the existing CloudFormation stack, creating a gap between the actual AWS environment and its Infrastructure as Code definition.
@@ -294,18 +299,31 @@ Combining AI-assisted investigation with human engineering judgment provides a p
 
 |---|---|
 | Cloud Platform | Amazon Web Services (AWS) |
+
 | Infrastructure as Code | AWS CloudFormation |
+
 | AI Development and Orchestration | Claude Code, AI Agents |
+
 | AI Agent Configuration | `.claude/agents/`, `CLAUDE.md` |
+
 | Identity and Access Management | AWS IAM, Least-Privilege Access |
+
 | Compute | Amazon EC2 |
+
 | Storage | Amazon S3, Amazon EBS |
+
 | Serverless | AWS Lambda, API Gateway |
+
 | Application Architecture | Amazon CloudFront, DynamoDB, EventBridge |
+
 | Monitoring and Observability | Amazon CloudWatch |
+
 | Architecture Visualization | Mermaid |
+
 | Version Control | Git, GitHub |
+
 | Cost Management | AWS Public Pricing, Infrastructure Cost Analysis |
+
 ---
 
 ## 10. Project Conclusion
